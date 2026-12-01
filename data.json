@@ -1,6 +1,6 @@
 {
  "asOf": "2026-11-13",
- "updated": "2026-12-01T17:45:51.775Z",
+ "updated": "2026-12-01T17:46:07.263Z",
  "source": "EquipmentShare & United Rentals reports 11/13/26; Cat Rentals 11/9/26; vendor off-rent confirmations",
  "units": [
   {
@@ -922,7 +922,7 @@
    "calloffEnteredOn": "2026-12-01"
   },
   {
-   "calloff": "",
+   "calloff": "2026-12-01",
    "calloffNo": "",
    "cls": "Electric Scissor Lift, 40' Narrow",
    "estStart": false,
@@ -943,7 +943,9 @@
    "tags": [],
    "util7": 0.75,
    "utilStale": true,
-   "utilAsOf": "2026-11-12"
+   "utilAsOf": "2026-11-12",
+   "calloffBy": "PioneerElectricGroup",
+   "calloffEnteredOn": "2026-12-01"
   },
   {
    "calloff": "2026-12-01",
