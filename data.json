@@ -1,6 +1,6 @@
 {
  "asOf": "2026-11-13",
- "updated": "2026-12-12T14:29:03.034Z",
+ "updated": "2026-12-12T14:29:11.013Z",
  "source": "EquipmentShare & United Rentals reports 11/13/26; Cat Rentals 11/9/26; vendor off-rent confirmations",
  "units": [
   {
@@ -938,7 +938,7 @@
    "schedOff": "2026-11-16",
    "source": "Vendor on-rent report, week of 10.12",
    "start": "2026-07-17",
-   "status": "on",
+   "status": "returned",
    "unit": "314263",
    "vendor": "EquipmentShare",
    "id": "25-014-04",
@@ -947,7 +947,8 @@
    "utilStale": true,
    "utilAsOf": "2026-11-12",
    "calloffBy": "PioneerElectricGroup",
-   "calloffEnteredOn": "2026-12-01"
+   "calloffEnteredOn": "2026-12-01",
+   "returnedOn": "2026-12-12"
   },
   {
    "calloff": "2026-12-01",
