@@ -1,6 +1,6 @@
 {
  "asOf": "2026-11-13",
- "updated": "2026-12-01T17:46:07.263Z",
+ "updated": "2026-12-12T14:28:54.645Z",
  "source": "EquipmentShare & United Rentals reports 11/13/26; Cat Rentals 11/9/26; vendor off-rent confirmations",
  "units": [
   {
@@ -886,14 +886,15 @@
    "schedOff": "2026-11-16",
    "source": "Vendor on-rent report, week of 10.12",
    "start": "2025-10-07",
-   "status": "on",
+   "status": "returned",
    "tags": [],
    "unit": "419832",
    "vendor": "EquipmentShare",
    "id": "25-014-02",
    "util7": 0,
    "utilStale": false,
-   "utilAsOf": "2026-11-12"
+   "utilAsOf": "2026-11-12",
+   "returnedOn": "2026-12-12"
   },
   {
    "calloff": "2026-12-01",
