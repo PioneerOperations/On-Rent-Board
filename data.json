@@ -1,6 +1,6 @@
 {
  "asOf": "2026-12-11",
- "updated": "2026-12-14T13:04:00.116Z",
+ "updated": "2026-12-14T13:04:49.284Z",
  "source": "EquipmentShare & United Rentals reports 12/11/26; Cat Rentals 12/7/26; vendor off-rent emails",
  "units": [
   {
@@ -1305,8 +1305,8 @@
    "returnedOn": "2026-11-10"
   },
   {
-   "calloff": "",
-   "calloffNo": "",
+   "calloff": "2026-12-14",
+   "calloffNo": "12/24",
    "cls": "Electric Scissor Lift, 45' - 46'",
    "estStart": false,
    "job": "25-016",
@@ -1326,7 +1326,9 @@
    "tags": [],
    "util7": 0.35,
    "utilStale": false,
-   "utilAsOf": "2026-12-04"
+   "utilAsOf": "2026-12-04",
+   "calloffBy": "PioneerElectricGroup",
+   "calloffEnteredOn": "2026-12-14"
   },
   {
    "calloff": "",
