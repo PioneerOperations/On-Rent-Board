@@ -1,6 +1,6 @@
 {
  "asOf": "2026-12-11",
- "updated": "2026-12-12T18:37:18.000Z",
+ "updated": "2026-12-14T13:04:00.116Z",
  "source": "EquipmentShare & United Rentals reports 12/11/26; Cat Rentals 12/7/26; vendor off-rent emails",
  "units": [
   {
@@ -436,7 +436,7 @@
    "vendor": "EquipmentShare",
    "id": "25-013-18",
    "tags": [],
-   "util7": 0.0,
+   "util7": 0,
    "utilStale": true,
    "utilAsOf": "2026-12-04"
   },
@@ -1231,8 +1231,8 @@
    "returnedOn": "2026-11-05"
   },
   {
-   "calloff": "",
-   "calloffNo": "",
+   "calloff": "2026-12-14",
+   "calloffNo": "12/14",
    "cls": "Electric Telescopic Boom Lift, 60' - 66'",
    "estStart": false,
    "job": "25-016",
@@ -1252,7 +1252,9 @@
    "tags": [],
    "util7": 12.86,
    "utilStale": true,
-   "utilAsOf": "2026-12-04"
+   "utilAsOf": "2026-12-04",
+   "calloffBy": "PioneerElectricGroup",
+   "calloffEnteredOn": "2026-12-14"
   },
   {
    "calloff": "2026-11-10",
@@ -1346,7 +1348,7 @@
    "vendor": "EquipmentShare",
    "id": "25-016-08",
    "tags": [],
-   "util7": 0.0,
+   "util7": 0,
    "utilStale": true,
    "utilAsOf": "2026-12-04"
   },
@@ -1617,7 +1619,7 @@
    "status": "on",
    "tags": [],
    "source": "Added on board",
-   "util7": 0.0,
+   "util7": 0,
    "utilStale": true,
    "utilAsOf": "2026-12-04"
   },
