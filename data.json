@@ -1,6 +1,6 @@
 {
  "asOf": "2026-12-11",
- "updated": "2026-12-14T13:10:25.387Z",
+ "updated": "2026-12-22T19:05:37.923Z",
  "source": "EquipmentShare & United Rentals reports 12/11/26; Cat Rentals 12/7/26; vendor off-rent emails",
  "units": [
   {
@@ -601,7 +601,7 @@
    "id": "25-013-25"
   },
   {
-   "calloff": "",
+   "calloff": "2026-12-22",
    "calloffNo": "",
    "cls": "CONTAINER 8X40X9'6\" HI CUBE",
    "estStart": true,
@@ -615,13 +615,16 @@
    "schedOff": "",
    "source": "Vendor on-rent report, week of 10.12",
    "start": "2026-08-10",
-   "status": "on",
+   "status": "returned",
    "tags": [
     "Billed under job 25-007"
    ],
    "unit": "12193486",
    "vendor": "United Rentals",
-   "id": "25-013-26"
+   "id": "25-013-26",
+   "calloffBy": "PioneerElectricGroup",
+   "calloffEnteredOn": "2026-12-22",
+   "returnedOn": "2026-12-22"
   },
   {
    "calloff": "",
