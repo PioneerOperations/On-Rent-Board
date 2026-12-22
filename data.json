@@ -1,6 +1,6 @@
 {
  "asOf": "2026-12-11",
- "updated": "2026-12-22T19:08:08.414Z",
+ "updated": "2026-12-22T19:08:33.664Z",
  "source": "EquipmentShare & United Rentals reports 12/11/26; Cat Rentals 12/7/26; vendor off-rent emails",
  "units": [
   {
@@ -675,8 +675,8 @@
    "calloffEnteredOn": "2026-12-22"
   },
   {
-   "calloff": "",
-   "calloffNo": "",
+   "calloff": "2026-12-22",
+   "calloffNo": "12/22",
    "cls": "CONTAINER 8X20X8'6\"",
    "estStart": true,
    "job": "25-013",
@@ -695,7 +695,9 @@
    ],
    "unit": "12124028",
    "vendor": "United Rentals",
-   "id": "25-013-29"
+   "id": "25-013-29",
+   "calloffBy": "PioneerElectricGroup",
+   "calloffEnteredOn": "2026-12-22"
   },
   {
    "calloff": "",
