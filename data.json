@@ -1,6 +1,6 @@
 {
  "asOf": "2026-12-11",
- "updated": "2026-12-22T19:08:33.664Z",
+ "updated": "2026-12-23T17:58:51.130Z",
  "source": "EquipmentShare & United Rentals reports 12/11/26; Cat Rentals 12/7/26; vendor off-rent emails",
  "units": [
   {
@@ -1621,11 +1621,11 @@
    "monthly": 900,
    "schedOff": "2026-12-25",
    "nextBill": "2026-12-22",
-   "calloff": "",
-   "calloffNo": "",
+   "calloff": "2026-12-23",
+   "calloffNo": "12/23",
    "notes": "",
-   "calloffBy": "",
-   "calloffEnteredOn": "",
+   "calloffBy": "PioneerElectricGroup",
+   "calloffEnteredOn": "2026-12-23",
    "estStart": false,
    "status": "on",
    "tags": [],
